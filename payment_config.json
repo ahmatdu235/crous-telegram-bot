@@ -1,0 +1,68 @@
+{
+  "premium_price": 5.0,
+  "premium_duration_days": 30,
+  "payment_methods": [
+    "simulated",
+    "stripe",
+    "paypal"
+  ],
+  "active_payment_method": "simulated",
+  "currency": "EUR",
+  "stripe": {
+    "secret_key": "",
+    "public_key": "",
+    "webhook_secret": "",
+    "products": {
+      "premium_monthly": "prod_xxxxxxxxxxxxxx",
+      "price_monthly": "price_xxxxxxxxxxxxxx"
+    }
+  },
+  "paypal": {
+    "client_id": "",
+    "client_secret": "",
+    "mode": "sandbox",
+    "product_id": "PROD-XXXXXXXXXXXX"
+  },
+  "payment_instructions": {
+    "simulated": "Mode simulation activé. Pour tester, utilise le bouton 'Simuler un paiement'.",
+    "stripe": "Paiement sécurisé par Stripe. Tu seras redirigé vers une page de paiement sécurisée.",
+    "paypal": "Paiement sécurisé par PayPal. Tu seras redirigé vers PayPal pour compléter le paiement."
+  },
+  "notifications": {
+    "payment_success": "🎉 Paiement confirmé ! Ton abonnement premium est maintenant activé.",
+    "payment_failed": "❌ Le paiement a échoué. Réessaie ou contacte le support.",
+    "payment_pending": "⏳ Paiement en attente de confirmation...",
+    "subscription_expiring_soon": "⚠️ Ton abonnement premium expire dans {days} jours. Renouvelle-le avec /premium",
+    "subscription_expired": "📅 Ton abonnement premium a expiré. Tu es repassé en mode gratuit."
+  },
+  "features": {
+    "free": {
+      "daily_notifications": 2,
+      "features": [
+        "Surveillance basique",
+        "2 notifications/jour",
+        "Support standard"
+      ]
+    },
+    "premium": {
+      "daily_notifications": "illimité",
+      "features": [
+        "Surveillance prioritaire",
+        "Notifications illimitées",
+        "Support prioritaire",
+        "Alertes instantanées",
+        "Statistiques détaillées"
+      ]
+    }
+  },
+  "refund_policy": {
+    "allowed": true,
+    "period_days": 14,
+    "conditions": "Remboursement sous 14 jours si non satisfait"
+  },
+  "tax_settings": {
+    "vat_rate": 20.0,
+    "included_in_price": true,
+    "country": "FR"
+  }
+}
